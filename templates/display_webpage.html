@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        tbody{
+            background-color: lightgoldenrodyellow;
+            width: 45rem;
+            height: 10rem;
+            border-style: double;
+            word-spacing: 2px;
+        }
+        th{
+            font-weight: bolder;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>display_webpages</h1>
+        <table border="'3px">
+            <tbody>
+            <tr>
+                <th>pk</th>
+                <th>topic_name</th>
+                <th>name</th>
+                <th>URL</th>
+            </tr>
+
+            {% for WO in EWQS %}
+
+                <tr>
+                    <td>{{WO.pk}}</td>
+                    <td>{{WO.topic_name}}</td>
+                    <td>{{WO.name}}</td>
+                    <td>{{WO.url}}</td>
+                </tr>
+
+            {% endfor %}
+            </tbody>
+        </table>
+    </center>
+</body>
+</html>
